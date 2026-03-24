@@ -1,17 +1,32 @@
-# React + Vite
+# Currency Converter (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, fast currency converter application that fetches real-time exchange rates from an external API. Built to practice JavaScript logic, API integration, and asynchronous programming.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Real-time Rates:** Fetches live data from `ExchangeRate-API`.
+- **Dynamic Conversion:** Updates as you change amounts or currencies.
+- **Responsive Logic:** Handles loading states and errors gracefully.
+- **Currency Swapping:** Instant swap between From/To currencies.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack & Concepts Applied
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# currency-convertor
+- **Frontend:** React.js (Vite)
+- **API Integration:** Native `fetch` API, `async/await`
+- **State Management:** `useState`, `useEffect`
+- **Security:** Environment Variables (`.env`) for API keys.
+
+---
+
+## How to Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone [https://github.com/nurehab/currency-convertor.git](https://github.com/nurehab/currency-convertor.git)
+cd currency-convertor
+```
